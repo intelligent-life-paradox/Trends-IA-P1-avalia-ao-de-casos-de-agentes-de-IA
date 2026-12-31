@@ -1,0 +1,378 @@
+casos:
+  matricula: Matrícula, rematrícula, trancamento e ajuste de disciplinas.
+  calendario: Datas do semestre, prazos acadêmicos e feriados.
+  documentos: Declarações, histórico escolar e certificados.
+  assistencia_estudantil: Bolsas, auxílios e serviços de apoio ao aluno.
+  canais_atendimento: Contatos, horários e setores da universidade.
+  solicitacao_academica: Solicitações que dependem de análise de um professor ou setor.
+  indefinido: A mensagem precisa de esclarecimento para ser classificada.
+  outros: Mensagens fora das categorias anteriores.
+
+informacoes:
+  - id: perfil_e_historia
+    caso: outros
+    titulo: História e missão da Universidade Federal do Ceará
+    resumo: >-
+      A UFC é uma autarquia federal vinculada ao Ministério da Educação, com
+      sede em Fortaleza. Foi criada pela Lei nº 2.373, de 16 de dezembro de 1954,
+      e instalada em 25 de junho de 1955, no Theatro José de Alencar. Seu primeiro
+      reitor foi Antônio Martins Filho. A instituição reuniu a Escola de Agronomia
+      e as faculdades de Direito, de Medicina e de Farmácia e Odontologia.
+      Oferece ensino público e gratuito e atua em pesquisa, extensão e inovação.
+      Seu lema institucional é “O universal pelo regional”.
+    fonte_oficial: https://www.ufc.br/pt/quem-somos
+
+  - id: brasao
+    caso: outros
+    titulo: Lema do brasão da UFC
+    resumo: >-
+      A inscrição em latim do brasão é “Virtus unita fortior”, que significa
+      “A virtude unida é mais forte”.
+    fonte_oficial: https://proplad.ufc.br/wp-content/uploads/2025/05/relatorio-de-gestao-2024.pdf#page=8
+
+  - id: origem_ufca
+    caso: outros
+    titulo: Criação da Universidade Federal do Cariri (UFCA)
+    resumo: >-
+      A UFCA foi criada em 2013 por desmembramento da UFC. O Provimento
+      nº 05/CONSUNI daquele ano atualizou o Estatuto da UFC após a mudança.
+    fonte_oficial: https://normadigital.ufc.br/consuni/provimento-no-05-consuni-de-31-de-julho-de-2013/
+
+  - id: campus_benfica
+    caso: canais_atendimento
+    titulo: Campus do Benfica e endereço da Reitoria
+    resumo: >-
+      A Reitoria fica na Avenida da Universidade, 2853, Benfica, Fortaleza–CE,
+      CEP 60020-181. No campus estão a PRAE, o Centro de Humanidades, as faculdades
+      de Direito, Educação e Economia, Administração, Atuária e Contabilidade,
+      os institutos de Arquitetura e Urbanismo e Design e de Filosofia e
+      Estudos Clássicos, e as Casas de Cultura Estrangeira.
+    fonte_oficial: https://www.ufc.br/pt/quem-somos/onde-estamos
+
+  - id: campus_pici
+    caso: canais_atendimento
+    titulo: Campus do Pici Prof. Prisco Bezerra
+    resumo: >-
+      Com 212 hectares, é o maior campus da UFC. Abriga a Biblioteca Central,
+      os centros de Ciências, Ciências Agrárias e Tecnologia, os institutos de
+      Cultura e Arte, de Educação Física e Esportes e UFC Virtual, e as
+      pró-reitorias de Graduação, Pesquisa e Pós-Graduação, Extensão, Cultura,
+      e Inovação e Relações Interinstitucionais.
+    fonte_oficial: https://www.ufc.br/pt/quem-somos/onde-estamos
+
+  - id: campus_porangabucu
+    caso: canais_atendimento
+    titulo: Campus do Porangabuçu
+    resumo: >-
+      O campus abriga a Faculdade de Medicina, a Faculdade de Farmácia,
+      Odontologia e Enfermagem, o Complexo Hospitalar da UFC e laboratórios e
+      clínicas da área da saúde.
+    fonte_oficial: https://www.ufc.br/pt/quem-somos/onde-estamos
+
+  - id: labomar
+    caso: canais_atendimento
+    titulo: Instituto de Ciências do Mar (Labomar)
+    resumo: >-
+      O Labomar é sediado no Meireles, em Fortaleza, e mantém o Centro de Estudos
+      Ambientais Costeiros (Ceac), estação de pesquisa no Eusébio. O portal
+      institucional indica a transferência do instituto para o futuro Campus Iracema.
+    fonte_oficial: https://www.ufc.br/pt/quem-somos/onde-estamos
+
+  - id: campi_interior
+    caso: outros
+    titulo: Campi da UFC no interior do Ceará
+    resumo: >-
+      A UFC tem campi em Crateús, Itapajé, Quixadá, Russas e Sobral. A presença em
+      Sobral remonta à criação do curso de Medicina em 2001. O campus de Quixadá
+      foi criado em 2006, o de Crateús em 2012 e o de Russas iniciou as atividades
+      em 2014. O Campus de Itapajé, Jardins de Anita, foi inaugurado em 2021.
+      A página reúne os portais dos cinco campi.
+    fonte_oficial: https://www.ufc.br/pt/quem-somos/onde-estamos
+
+  - id: cursos_graduacao
+    caso: outros
+    titulo: Catálogo dos cursos de graduação por campus
+    resumo: >-
+      Use o catálogo da Prograd para confirmar o campus, o grau acadêmico e o
+      turno do curso. Para saber se há vagas em uma edição do SiSU, consulte
+      o edital e a tabela de cursos e vagas da edição correspondente.
+    fonte_oficial: https://prograd.ufc.br/pt/cursos-de-graduacao/
+
+  - id: cursos_quixada
+    caso: outros
+    titulo: Cursos do Campus de Quixadá
+    resumo: >-
+      O campus é voltado à tecnologia da informação e comunicação. Seu portal
+      apresenta Ciência da Computação, Design Digital, Engenharia de Computação,
+      Engenharia de Software, Inteligência Artificial, Redes de Computadores e
+      Sistemas de Informação, além do Mestrado em Computação.
+    fonte_oficial: https://www.quixada.ufc.br/campus/
+
+  - id: cursos_crateus
+    caso: outros
+    titulo: Cursos do Campus de Crateús
+    resumo: >-
+      O campus apresenta cinco bacharelados: Ciência da Computação,
+      Engenharia Ambiental, Engenharia Civil, Engenharia de Minas e Sistemas
+      de Informação. Consulte o catálogo da Prograd para a denominação oficial
+      do curso e o edital de ingresso para a oferta de vagas.
+    fonte_oficial: https://site.crateus.ufc.br/sobre-a-graduacao/
+
+  - id: cursos_itapaje
+    caso: outros
+    titulo: Cursos do Campus de Itapajé
+    resumo: >-
+      O portal do campus reúne os cursos de Análise e Desenvolvimento de
+      Sistemas, Ciência de Dados, Segurança da Informação e Teatro.
+    fonte_oficial: https://itapaje.ufc.br/pt/academico/graduacao
+
+  - id: cursos_russas
+    caso: outros
+    titulo: Cursos do Campus de Russas
+    resumo: >-
+      Consulte a página de ensino de graduação do campus para informações
+      sobre Ciência da Computação, Engenharia Civil, Engenharia de Produção,
+      Engenharia de Software e Engenharia Mecânica.
+    fonte_oficial: https://russas.ufc.br/pt/graduacao
+
+  - id: coordenacoes_sobral
+    caso: canais_atendimento
+    titulo: Coordenações dos cursos do Campus de Sobral
+    resumo: >-
+      O campus mantém um diretório com endereços, telefones e e-mails das
+      coordenações, incluindo Medicina, Odontologia e os cursos de Engenharia.
+    fonte_oficial: https://sobral.ufc.br/enderecos-e-telefones/cursos-graduacao/
+
+  - id: departamentos_centro_tecnologia
+    caso: canais_atendimento
+    titulo: Departamento de Engenharia de Teleinformática
+    resumo: >-
+      O DETI integra o Centro de Tecnologia no Campus do Pici. Sua página de
+      atendimento informa a localização e os canais institucionais da secretaria.
+    fonte_oficial: https://deti.ufc.br/pt/sobre-o-departamento-de-engenharia-de-teleinformatica/localizacao-e-atendimento/
+
+  - id: departamento_computacao
+    caso: canais_atendimento
+    titulo: Departamento de Computação em Fortaleza
+    resumo: >-
+      Consulte a página de graduação do Departamento de Computação para
+      informações sobre o curso de Ciência da Computação em Fortaleza.
+    fonte_oficial: https://dc.ufc.br/pt/ensino/graduacao/
+
+  - id: ingresso_sisu
+    caso: matricula
+    titulo: Ingresso pelo SiSU e matrícula de ingressantes
+    resumo: >-
+      O portal SiSU na UFC publica editais, cursos e vagas, chamadas e instruções
+      de matrícula. Quem foi convocado deve conferir o procedimento, o prazo e
+      os documentos da sua chamada e modalidade de concorrência.
+    fonte_oficial: https://sisu.ufc.br/pt/
+
+  - id: outras_formas_ingresso
+    caso: matricula
+    titulo: Transferência, admissão de graduados e outras formas de ingresso
+    resumo: >-
+      A página de ingresso da Prograd reúne informações sobre outras formas
+      de seleção na graduação. Consulte o edital correspondente para verificar
+      vagas, elegibilidade e prazos.
+    fonte_oficial: https://prograd.ufc.br/pt/ingresso-na-ufc/
+
+  - id: sigaa
+    caso: canais_atendimento
+    titulo: Sistema Integrado de Gestão de Atividades Acadêmicas (SIGAA)
+    resumo: >-
+      O Portal do Discente reúne serviços acadêmicos como matrícula, consulta
+      de turmas e emissão de documentos. A tela de acesso também oferece
+      opções de cadastro e recuperação de login e senha.
+    fonte_oficial: https://si3.ufc.br/sigaa/
+
+  - id: matricula_veteranos
+    caso: matricula
+    titulo: Matrícula, ajuste e matrícula em tempo real
+    resumo: >-
+      Veteranos podem solicitar matrícula no SIGAA ou na coordenação do curso
+      no prazo do Calendário Universitário. No ajuste, podem incluir ou
+      excluir disciplinas. A matrícula em tempo real permite incluir
+      disciplinas e receber o resultado na hora. Consulte no calendário
+      as datas de cada etapa.
+    fonte_oficial: https://prograd.ufc.br/pt/perguntas-frequentes/matricula-procedimentos/
+
+  - id: trancamento_parcial
+    caso: matricula
+    titulo: Trancamento de uma ou mais disciplinas
+    resumo: >-
+      O próprio estudante solicita o trancamento parcial pelo SIGAA dentro
+      do prazo do Calendário Universitário. A Prograd informa que o pedido
+      não é permitido no semestre de ingresso do aluno no curso.
+    fonte_oficial: https://prograd.ufc.br/pt/perguntas-frequentes/matricula-trancamento-parcial/
+
+  - id: trancamento_total
+    caso: matricula
+    titulo: Trancamento total de matrícula
+    resumo: >-
+      Encaminhe o pedido à coordenação do curso. O motivo e o momento da
+      solicitação determinam o prazo e os comprovantes exigidos. Confira
+      as regras da Prograd e as datas no Calendário Universitário.
+    fonte_oficial: https://prograd.ufc.br/pt/perguntas-frequentes/matricula-trancamento-total/
+
+  - id: calendario_2027
+    caso: calendario
+    titulo: Calendário Universitário de 2027
+    resumo: >-
+      Consulte o calendário oficial para verificar início e fim dos semestres,
+      matrícula, ajuste, trancamento, aproveitamento de estudos, feriados e
+      recessos. Para outros anos, consulte a edição correspondente no portal da UFC.
+    fonte_oficial: https://ufc2012.ufc.br/calendario-universitario/2027
+
+  - id: historico_escolar
+    caso: documentos
+    titulo: Histórico escolar da graduação
+    resumo: >-
+      Alunos e ex-alunos podem baixar o histórico escolar no SIGAA. Quem
+      estudou antes da implantação do sistema também pode fazer o cadastro.
+      Se o cadastro de ex-aluno falhar, a Prograd orienta a contatar
+      dmd@prograd.ufc.br e consultar a lista de documentos nessa página.
+    fonte_oficial: https://prograd.ufc.br/pt/perguntas-frequentes/historico/
+
+  - id: comprovantes_matricula
+    caso: documentos
+    titulo: Atestado de matrícula, declaração de vínculo e carteira estudantil
+    resumo: >-
+      O estudante pode emitir o atestado de matrícula e a declaração de vínculo
+      pelo Portal do Discente no SIGAA. A FAQ da Prograd também informa onde
+      consultar o procedimento da carteira estudantil em Fortaleza.
+    fonte_oficial: https://prograd.ufc.br/pt/perguntas-frequentes/carteira-de-estudante/
+
+  - id: segunda_via_diploma
+    caso: documentos
+    titulo: Segunda via do diploma de graduação
+    resumo: >-
+      A FAQ da Prograd informa as etapas e os documentos para solicitar a
+      segunda via do diploma de graduação.
+    fonte_oficial: https://prograd.ufc.br/pt/perguntas-frequentes/diploma-segunda-via/
+
+  - id: certificados_extensao
+    caso: documentos
+    titulo: Certificados de extensão
+    resumo: >-
+      A Pró-Reitoria de Extensão (Prex) publica o acesso ao sistema de
+      emissão de certificados e as orientações de uso.
+    fonte_oficial: https://prex.ufc.br/pt/sistemas/
+
+  - id: revisao_nota
+    caso: solicitacao_academica
+    titulo: Revisão de nota de avaliação na graduação
+    resumo: >-
+      Envie uma justificativa por escrito ao departamento que oferta a
+      disciplina em até três dias úteis após tomar conhecimento do resultado.
+    fonte_oficial: https://prograd.ufc.br/pt/perguntas-frequentes/vida-academica/
+
+  - id: segunda_chamada
+    caso: solicitacao_academica
+    titulo: Segunda chamada de prova na graduação
+    resumo: >-
+      Solicite a segunda chamada por escrito ao departamento que oferta a
+      disciplina em até três dias úteis depois da primeira chamada.
+    fonte_oficial: https://prograd.ufc.br/pt/perguntas-frequentes/vida-academica/
+
+  - id: aproveitamento_estudos
+    caso: solicitacao_academica
+    titulo: Aproveitamento de disciplinas já cursadas
+    resumo: >-
+      Apresente à coordenação do curso o requerimento com os componentes que
+      deseja aproveitar. A Prograd publica o formulário e a norma com a
+      documentação exigida. Confira o prazo no Calendário Universitário.
+    fonte_oficial: https://prograd.ufc.br/pt/documentos-e-formularios/documentos-da-copic-coordenadoria-de-planejamento-informacao-e-comunicacao/aproveitamento-de-estudos/
+
+  - id: coordenacoes_graduacao
+    caso: canais_atendimento
+    titulo: Contatos das coordenações de graduação
+    resumo: >-
+      A Prograd orienta como localizar o contato institucional da coordenação
+      de cada curso e como entrar em contato pelo SIGAA. Confirme o curso e
+      o campus para identificar o setor correto.
+    fonte_oficial: https://prograd.ufc.br/pt/perguntas-frequentes/contatos-com-coordenacoes-estudantes/
+
+  - id: diretorio_institucional
+    caso: canais_atendimento
+    titulo: Diretório de contatos institucionais da UFC
+    resumo: >-
+      Consulte o diretório para confirmar como entrar em contato com unidades
+      acadêmicas e setores administrativos. Para serviços de graduação,
+      pesquisa e pós-graduação, extensão ou assistência estudantil, localize
+      a pró-reitoria responsável pela demanda.
+    fonte_oficial: https://ufc.br/index.php/pt/contatos
+
+  - id: auxilios_bolsas
+    caso: assistencia_estudantil
+    titulo: Auxílios e bolsas da PRAE
+    resumo: >-
+      A Pró-Reitoria de Assistência Estudantil (PRAE) reúne informações sobre
+      programas como auxílio moradia, residência universitária, isenção de
+      taxa do Restaurante Universitário e bolsas. Consulte o edital de
+      cada programa para confirmar requisitos, documentos, campus e inscrição.
+    fonte_oficial: https://prae.ufc.br/pt/auxilios-e-bolsas-estudantis/
+
+  - id: restaurante_universitario
+    caso: assistencia_estudantil
+    titulo: Restaurante Universitário (RU)
+    resumo: >-
+      No portal do RU, consulte o cardápio, as unidades, os horários e as
+      regras de acesso. Informe o campus ou a unidade e a data para localizar
+      a orientação aplicável.
+    fonte_oficial: https://prae.ufc.br/pt/restaurante-universitario/
+
+  - id: saude_bem_estar
+    caso: assistencia_estudantil
+    titulo: Apoio pedagógico, psicossocial e de saúde
+    resumo: >-
+      O portal de assistência estudantil indica os serviços de atendimento
+      pedagógico e psicopedagógico, acolhimento psicossocial e atendimento
+      psicológico, entre outras ações de saúde e bem-estar.
+    fonte_oficial: https://www.ufc.br/pt/ensino/assistencia-estudantil
+
+  - id: acessibilidade
+    caso: assistencia_estudantil
+    titulo: Secretaria de Acessibilidade UFC Inclui
+    resumo: >-
+      A Secretaria de Acessibilidade orienta estudantes com deficiência
+      sobre os serviços de apoio. O portal apresenta os serviços e as formas
+      de atendimento.
+    fonte_oficial: https://acessibilidade.ufc.br/pt/servicos
+
+  - id: transporte_universitario
+    caso: assistencia_estudantil
+    titulo: Ônibus intercampi e intracampus
+    resumo: >-
+      A Superintendência de Infraestrutura publica os itinerários e horários
+      dos ônibus da UFC. Confira a linha e o sentido do deslocamento na página
+      do serviço.
+    fonte_oficial: https://ufcinfra.ufc.br/pt/catalogo-de-servicos/transporte/itinerario-dos-onibus-da-ufc-medida-protecao/
+
+  - id: sistema_bibliotecas
+    caso: canais_atendimento
+    titulo: Sistema de Bibliotecas da UFC (SiBi)
+    resumo: >-
+      A direção do SiBi fica no bloco 308 do Campus do Pici. O telefone
+      institucional é (85) 3366-9513 e o e-mail é direcao@sibi.ufc.br. A
+      página também indica os contatos do acervo digital, do Repositório
+      Institucional e da Coordenadoria de Acessibilidade.
+    fonte_oficial: https://biblioteca.ufc.br/pt/contatos/direcao-do-sibi/
+
+  - id: ouvidoria
+    caso: canais_atendimento
+    titulo: Ouvidoria Geral da UFC e Fala.BR
+    resumo: >-
+      A Ouvidoria recebe manifestações como reclamações, denúncias, sugestões
+      e elogios. O portal institucional indica como registrar e acompanhar
+      manifestações pelo Fala.BR e como obter atendimento da Ouvidoria.
+    fonte_oficial: https://ufc.br/pt/ouvidoria-geral-da-ufc
+
+  - id: pos_graduacao
+    caso: outros
+    titulo: Mestrados, doutorados e seleção de pós-graduação
+    resumo: >-
+      O portal de pós-graduação reúne os programas da UFC. Consulte a página
+      do programa e o edital de seleção para verificar se há inscrições
+      abertas, quais são os requisitos e onde enviar a candidatura.
+    fonte_oficial: https://www.ufc.br/pt/ensino/pos-graduacao
