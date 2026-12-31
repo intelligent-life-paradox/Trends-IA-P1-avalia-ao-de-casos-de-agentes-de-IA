@@ -1,0 +1,11 @@
+casos:
+  matricula: Matrícula, rematrícula, trancamento e ajuste de disciplinas.
+  calendario: Datas do semestre, prazos acadêmicos e feriados.
+  documentos: Declarações, histórico escolar e certificados.
+  assistencia_estudantil: Bolsas, auxílios e serviços de apoio ao aluno.
+  canais_atendimento: Contatos, horários e setores da universidade.
+  solicitacao_academica: Solicitações que dependem de análise de um professor ou setor.
+  indefinido: A mensagem precisa de esclarecimento para ser classificada.
+  outros: Mensagens fora das categorias anteriores.
+
+informacoes: []
