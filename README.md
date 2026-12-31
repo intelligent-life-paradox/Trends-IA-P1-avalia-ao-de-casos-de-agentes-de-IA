@@ -1,0 +1,23 @@
+﻿# Avaliação de casos de uso de agentes de IA
+
+O chat recebe a pergunta do aluno e passa por três tarefas sequenciais. A Crew classifica a intenção, redige uma resposta com base no manifesto e entrega ao aluno o texto revisado.
+
+## Primeira execução no PowerShell
+
+1. Abra o terminal na pasta que contém o `pyproject.toml`, com Python 3.11 e `uv` instalados.
+2. Defina `OPENAI_API_KEY` e `GROQ_API_KEY` no `.env` para os modelos do `agents.yaml`. Para executar os três agentes com um único modelo Groq, defina `GROQ_MODEL` com o prefixo `groq/`.
+3. Preencha a seção `informacoes` do manifesto com dados e fontes oficiais. Para habilitar a consulta à página de contatos pelo respondente, defina `UNIVERSIDADE_URL_CONTATOS` no `.env`.
+4. Instale as dependências e abra o chat.
+
+   ```powershell
+   uv sync --python 3.11
+   uv run crewai run
+   ```
+
+## Onde editar
+
+- `src/P1/config/manifesto_universidade.yaml` contém as categorias e as informações oficiais.
+- `src/P1/config/agents.yaml` contém os papéis, objetivos e modelos dos agentes.
+- `src/P1/config/tasks.yaml` contém os prompts e as dependências entre as tarefas.
+- `src/P1/crew.py` monta a Crew e recebe os turnos do chat.
+- `src/P1/main.py` carrega o `.env` e abre a conversa.
