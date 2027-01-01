@@ -31,7 +31,7 @@ class P1:
     @agent
     def analista(self) -> Agent:
         config = self.agents_config["analista"]
-        model = os.getenv("GROQ_MODEL") or config["llm"]
+        model = os.getenv("P1_MODEL") or os.getenv("GROQ_MODEL") or config["llm"]
         effort = "low" if model.startswith("groq/") else "none"
         return Agent(
             config=config,
@@ -41,20 +41,31 @@ class P1:
     @agent
     def respondente(self) -> Agent:
         config = self.agents_config["respondente"]
-        model = os.getenv("GROQ_MODEL") or config["llm"]
+        model = os.getenv("P1_MODEL") or os.getenv("GROQ_MODEL") or config["llm"]
         url_contatos = os.getenv("UNIVERSIDADE_URL_CONTATOS", "").strip()
         tools = [ScrapeWebsiteTool(website_url=url_contatos)] if url_contatos else []
         return Agent(
             config=config,
-            llm=LLM(model=model, temperature=0.5, reasoning_effort="medium"),
+            llm=LLM(
+                model=model,
+                temperature=None if model.startswith("openai/") else 0.5,
+                reasoning_effort="medium",
+            ),
             tools=tools,
         )
 
     @agent
     def revisor(self) -> Agent:
         config = self.agents_config["revisor"]
-        model = os.getenv("GROQ_MODEL") or config["llm"]
-        return Agent(config=config, llm=LLM(model=model, temperature=0.1, reasoning_effort="high"))
+        model = os.getenv("P1_MODEL") or os.getenv("GROQ_MODEL") or config["llm"]
+        return Agent(
+            config=config,
+            llm=LLM(
+                model=model,
+                temperature=None if model.startswith("openai/") else 0.1,
+                reasoning_effort="high",
+            ),
+        )
 
     def validar_categoria(self, resultado: TaskOutput) -> tuple[bool, str]:
         categoria = resultado.raw.strip()
