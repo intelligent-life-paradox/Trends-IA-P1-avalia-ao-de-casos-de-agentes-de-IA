@@ -16,6 +16,9 @@ O chat recebe a pergunta do aluno e passa por três tarefas sequenciais. A Crew 
 
 ## Testes do Nível Básico pela CLI
 
+A [entrega do P1 Básico](P1-Basico.md) reúne a análise das funcionalidades,
+o prompt protótipo e os resultados dos testes.
+
 Com as dependências instaladas e a credencial do modelo configurada no
 `.env`, execute na raiz do projeto:
 
